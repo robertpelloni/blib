@@ -1,3 +1,5 @@
+> **MERGED — Dec 18, 2026.** Robert approved the btk + blib merge; this repo's `libs/` reference set now lives in [bobtk](https://github.com/robertpelloni/bobtk) under `libs/` at the same pins. This repository is retained, archived, as reference history. Nothing here was deleted.
+
 # blib
 
 **b[lib] — the companion absorption library.**
